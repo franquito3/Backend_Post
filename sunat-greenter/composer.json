@@ -1,0 +1,24 @@
+{
+  "name": "pos-peru/sunat-greenter-service",
+  "description": "Microservicio stateless en PHP con Greenter para firma y emision CPE SUNAT (Peru)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-dom": "*",
+    "ext-json": "*",
+    "ext-openssl": "*",
+    "ext-soap": "*",
+    "ext-xml": "*",
+    "ext-zip": "*",
+    "greenter/lite": "^5.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "PosSunat\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}

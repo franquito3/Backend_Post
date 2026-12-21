@@ -1,0 +1,92 @@
+{
+  "opciones": {
+    "entorno": "BETA",
+    "solo_firmar": false
+  },
+  "empresa": {
+    "ruc": "20123456789",
+    "razon_social": "MI NEGOCIO COMERCIAL S.A.C.",
+    "nombre_comercial": "MI NEGOCIO",
+    "direccion": {
+      "ubigeo": "150101",
+      "departamento": "LIMA",
+      "provincia": "LIMA",
+      "distrito": "LIMA",
+      "direccion": "AV. AREQUIPA 1234",
+      "codigo_local": "0000"
+    },
+    "sol": {
+      "usuario": "MODDATOS",
+      "clave": "moddatos"
+    },
+    "certificado": {
+      "formato": "PEM",
+      "contenido_base64": "REEMPLAZAR_POR_CERTIFICADO_PEM_EN_BASE64",
+      "clave": null
+    }
+  },
+  "comprobante": {
+    "ubl_version": "2.1",
+    "tipo_operacion": "0101",
+    "tipo_documento": "01",
+    "serie": "F001",
+    "correlativo": "00000001",
+    "fecha_emision": "2026-12-20T18:45:00-05:00",
+    "tipo_moneda": "PEN",
+    "forma_pago": {
+      "tipo": "Contado"
+    },
+    "cliente": {
+      "tipo_doc": "6",
+      "num_doc": "20601234567",
+      "razon_social": "CLIENTE EMPRESA S.A.C.",
+      "direccion": "JR. UNION 456, LIMA"
+    },
+    "totales": {
+      "mto_oper_gravadas": 100.00,
+      "mto_oper_exoneradas": 20.00,
+      "mto_oper_inafectas": 0.00,
+      "mto_igv": 18.00,
+      "total_impuestos": 18.00,
+      "valor_venta": 120.00,
+      "sub_total": 138.00,
+      "mto_imp_venta": 138.00
+    },
+    "items": [
+      {
+        "codigo": "PROD-001",
+        "unidad": "NIU",
+        "cantidad": 2,
+        "descripcion": "TECLADO MECANICO USB",
+        "mto_valor_unitario": 50.00,
+        "mto_valor_venta": 100.00,
+        "mto_base_igv": 100.00,
+        "porcentaje_igv": 18.0,
+        "igv": 18.00,
+        "tipo_afectacion_igv": "10",
+        "total_impuestos": 18.00,
+        "mto_precio_unitario": 59.00
+      },
+      {
+        "codigo": "PROD-002",
+        "unidad": "NIU",
+        "cantidad": 1,
+        "descripcion": "LIBRO DE CONTABILIDAD",
+        "mto_valor_unitario": 20.00,
+        "mto_valor_venta": 20.00,
+        "mto_base_igv": 20.00,
+        "porcentaje_igv": 0.0,
+        "igv": 0.00,
+        "tipo_afectacion_igv": "20",
+        "total_impuestos": 0.00,
+        "mto_precio_unitario": 20.00
+      }
+    ],
+    "leyendas": [
+      {
+        "code": "1000",
+        "value": "CIENTO TREINTA Y OCHO CON 00/100 SOLES"
+      }
+    ]
+  }
+}
